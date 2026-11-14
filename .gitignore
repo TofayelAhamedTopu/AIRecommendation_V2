@@ -1,0 +1,43 @@
+# =========================
+# Build output
+# =========================
+bin/
+obj/
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.user
+*.suo
+
+# =========================
+# Databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Local config with secrets
+# =========================
+appsettings.Development.json
+
+# =========================
+# Chat history / local logs
+# =========================
+history/
+chat_history.json
+
+# =========================
+# OS files
+# =========================
+Thumbs.db
+.DS_Store

@@ -1,0 +1,33 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Documentation/">
+    <File Path=".gitignore" />
+    <File Path="Documentation/AI Recommendation Agent _Team_NextGen_AI-Papper.docx" />
+    <File Path="Documentation/AIRecommendationReadme.md" />
+    <File Path="Documentation/ImportModeReadme.md" />
+    <File Path="Documentation/WebAPIReadme.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="database_setup.sql" />
+    <File Path="setup-native-libs.ps1" />
+  </Folder>
+  <Project Path="AIRecommendation.Core/AIRecommendation.Core.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="AIRecommendation/AIRecommendation.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="ImportMode/ImportMode.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="UnitTest/UnitTest.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="WebAPI/WebAPI.csproj">
+    <Platform Project="x64" />
+  </Project>
+</Solution>

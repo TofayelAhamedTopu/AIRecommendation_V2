@@ -1,0 +1,28 @@
+Timestamp,Query,Intent,RouterMs,SearchMs,Top1Score,Top5AvgScore
+2026-03-31 03:36:29,"Recommend me a sci-fi movie",Movies,21.90,3959.65,0.4400,0.4233
+2026-03-31 03:36:31,"Suggest a crime movie based on true story",Movies,3.04,1904.52,0.3100,0.3033
+2026-03-31 03:36:31,"Recommend a Korean thriller movie",Movies,0.02,500.53,0.4800,0.4667
+2026-03-31 03:36:38,"Suggest director Christopher Nolan movie",Movies,0.02,6470.49,0.3700,0.3667
+2026-03-31 03:36:38,"Best action movies in 2010?",Movies,1.90,369.43,0.3700,0.3400
+2026-03-31 03:36:38,"What is the country of Parasite?",Movies,1.51,369.37,1.0000,1.0000
+2026-03-31 03:36:38,"Director of Gladiator movie?",Movies,0.02,55.08,1.0000,1.0000
+2026-03-31 03:36:40,"What genre is Gladiator movie?",Movies,0.02,1254.08,1.0000,1.0000
+2026-03-31 03:36:40,"What is the rating of Inception?",Movies,0.02,341.00,1.0000,1.0000
+2026-03-31 03:36:40,"Blade Runner movie weather?",Movies,0.02,347.88,1.0000,1.0000
+2026-03-31 03:36:40,"How many language in movies?",5,0.02,37.83,1.0000,1.0000
+2026-03-31 03:36:41,"How many Country in movies",5,0.02,30.19,1.0000,1.0000
+2026-03-31 03:36:46,"How to fix my wifi?",UserSupport,0.02,5211.57,0.5300,0.4667
+2026-03-31 03:36:52,"Printer is not working",UserSupport,0.02,6222.12,0.5800,0.5600
+2026-03-31 03:36:57,"Laptop is overheating",UserSupport,0.02,4718.27,0.5300,0.4667
+2026-03-31 03:37:02,"VPN connection failed",UserSupport,0.02,5109.62,0.5800,0.5100
+2026-03-31 03:37:07,"I forgot my password",UserSupport,0.02,5452.99,0.4700,0.4600
+2026-03-31 03:37:12,"My internet is not working, what should I do?",UserSupport,0.02,4755.39,0.4900,0.4300
+2026-03-31 03:37:17,"How to connect to the router?",UserSupport,0.02,4808.13,0.4800,0.4267
+2026-03-31 03:37:21,"My computer has a blue screen",UserSupport,0.02,4609.84,0.5600,0.4633
+2026-03-31 03:37:24,"Tell me about digital marketing",Documents,0.02,2690.75,0.5600,0.3200
+2026-03-31 03:37:28,"Week 8 Study plan?",Documents,0.02,3828.30,0.5100,0.3300
+2026-03-31 03:37:31,"What is Gemini?",Documents,0.02,3197.37,0.5800,0.2933
+2026-03-31 03:37:33,"do you know messi",RecommendDocuments,0.02,1632.86,0.0000,0.0000
+2026-03-31 03:37:35,"Summarize the company policy",Documents,0.02,2688.16,0.2200,0.1900
+2026-03-31 03:37:37,"Tell me about messi",RecommendDocuments,0.02,1847.99,0.0000,0.0000
+2026-03-31 03:37:40,"what is the plan for next week",Documents,0.06,2318.68,0.3100,0.1900
