@@ -1,0 +1,13 @@
+Feature: Relaxing Algorithm Console App (REQ-01)
+
+  Scenario: S-01.1 Lookup Products that match given values.
+    Given the set of column values C1=val1, C2=val2,.,CN=valN
+    When no products returned
+    Then Relaxing of values is applied in S-01.2
+
+  Scenario: S-01.2 Relaxing values
+    Given the set of column values C1=val1, C2=val2,.,CN=valN
+    If no matching products retrieved in S-01.1
+    Then Lookup in the table N Nachbarn values of all of given columns and generate T-SQL with WHERE condition that for sure fits products in the range of retrieved Nachbarn values.
+
+
