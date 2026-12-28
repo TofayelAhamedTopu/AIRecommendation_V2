@@ -15,6 +15,14 @@
     <File Path="database_setup.sql" />
     <File Path="setup-native-libs.ps1" />
   </Folder>
+  <Folder Name="/spec-templates/">
+    <File Path="spec-templates/constitution.md" />
+    <File Path="spec-templates/plan.md" />
+    <File Path="spec-templates/README.md" />
+    <File Path="spec-templates/spec-guideline.md" />
+    <File Path="spec-templates/spec.md" />
+    <File Path="spec-templates/tasks.md" />
+  </Folder>
   <Project Path="AIRecommendation.Core/AIRecommendation.Core.csproj">
     <Platform Project="x64" />
   </Project>
