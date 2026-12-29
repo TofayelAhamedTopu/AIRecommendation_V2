@@ -23,6 +23,10 @@
     <File Path="spec-templates/spec.md" />
     <File Path="spec-templates/tasks.md" />
   </Folder>
+  <Folder Name="/spec/">
+    <File Path="spec/constitution.md" />
+    <File Path="spec/spec.md" />
+  </Folder>
   <Project Path="AIRecommendation.Core/AIRecommendation.Core.csproj">
     <Platform Project="x64" />
   </Project>
