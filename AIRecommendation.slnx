@@ -23,7 +23,7 @@
     <File Path="spec-templates/spec.md" />
     <File Path="spec-templates/tasks.md" />
   </Folder>
-  <Folder Name="/spec/">
+  <Folder Name="/specs/">
     <File Path="spec/constitution.md" />
     <File Path="spec/spec.md" />
   </Folder>
