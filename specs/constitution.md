@@ -3,7 +3,7 @@
 Rules that are always true for this project. People and AI tools must follow them.
 
 ## Technology
-- C1: .NET 11, C# latest, nullable reference types enabled.
+- C1: .NET 11, C# latest, nullable reference types enabled. All projects are built for x64, because SQL Server 2025 and the OCR DLLs need it.
 - C2: Unit tests with MSTest. Test project: `UnitTest`.
 - C3: No new NuGet package without a decision (`D-xx`) in plan.md.
 - C4: Database: SQL Server 2025 locally, later the Azure SQL server given by the professor. Embeddings are stored once, in the native `VECTOR(1536)` type.
