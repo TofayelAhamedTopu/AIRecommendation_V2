@@ -27,6 +27,9 @@
     <File Path="specs/constitution.md" />
     <File Path="specs/spec.md" />
   </Folder>
+  <Folder Name="/specs/reviews/">
+    <File Path="specs/reviews/spec-review.md" />
+  </Folder>
   <Project Path="AIRecommendation.Core/AIRecommendation.Core.csproj">
     <Platform Project="x64" />
   </Project>
