@@ -23,6 +23,16 @@
     <File Path="spec-templates/spec.md" />
     <File Path="spec-templates/tasks.md" />
   </Folder>
+  <Folder Name="/spec-templates/prompts/">
+    <File Path="spec-templates/prompts/01-clarify-spec.md" />
+    <File Path="spec-templates/prompts/02-refine-spec.md" />
+    <File Path="spec-templates/prompts/03-review-spec.md" />
+    <File Path="spec-templates/prompts/04-create-plan.md" />
+    <File Path="spec-templates/prompts/05-create-tasks.md" />
+    <File Path="spec-templates/prompts/06-check-consistency.md" />
+    <File Path="spec-templates/prompts/07-implement-task.md" />
+    <File Path="spec-templates/prompts/Sample - Relaxing Algorithm Console.txt" />
+  </Folder>
   <Folder Name="/specs/">
     <File Path="specs/constitution.md" />
     <File Path="specs/spec.md" />
